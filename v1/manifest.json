@@ -1,0 +1,133 @@
+{
+  "v": "v1",
+  "bundle": "lexicon.json",
+  "bytes": 2952616,
+  "sha256": "9b27c545cf5ebfc61bec6cef0a0ff17714ef77f3f167d016bd76c95892bc2225",
+  "files": [
+    {
+      "name": "audio-miss",
+      "bytes": 23457,
+      "lite": false
+    },
+    {
+      "name": "audio-src",
+      "bytes": 168224,
+      "lite": false
+    },
+    {
+      "name": "b3a",
+      "bytes": 5224,
+      "lite": true
+    },
+    {
+      "name": "b3b",
+      "bytes": 5085,
+      "lite": true
+    },
+    {
+      "name": "b4a",
+      "bytes": 4630,
+      "lite": true
+    },
+    {
+      "name": "b4b",
+      "bytes": 4969,
+      "lite": true
+    },
+    {
+      "name": "b5a",
+      "bytes": 3661,
+      "lite": true
+    },
+    {
+      "name": "b6a",
+      "bytes": 2933,
+      "lite": true
+    },
+    {
+      "name": "b7a",
+      "bytes": 9911,
+      "lite": true
+    },
+    {
+      "name": "b7b",
+      "bytes": 8699,
+      "lite": true
+    },
+    {
+      "name": "b8a",
+      "bytes": 8038,
+      "lite": true
+    },
+    {
+      "name": "b8b",
+      "bytes": 6296,
+      "lite": true
+    },
+    {
+      "name": "b9a",
+      "bytes": 6072,
+      "lite": true
+    },
+    {
+      "name": "b9b",
+      "bytes": 4088,
+      "lite": true
+    },
+    {
+      "name": "cet4",
+      "bytes": 180091,
+      "lite": true
+    },
+    {
+      "name": "cet6",
+      "bytes": 222115,
+      "lite": true
+    },
+    {
+      "name": "dict",
+      "bytes": 1370768,
+      "lite": false
+    },
+    {
+      "name": "hb",
+      "bytes": 261956,
+      "lite": true
+    },
+    {
+      "name": "notes",
+      "bytes": 106550,
+      "lite": false
+    },
+    {
+      "name": "pic-words",
+      "bytes": 81938,
+      "lite": false
+    },
+    {
+      "name": "realwords",
+      "bytes": 142890,
+      "lite": false
+    },
+    {
+      "name": "refs",
+      "bytes": 141634,
+      "lite": false
+    },
+    {
+      "name": "refsup",
+      "bytes": 104451,
+      "lite": true
+    },
+    {
+      "name": "t10",
+      "bytes": 756,
+      "lite": true
+    },
+    {
+      "name": "zk",
+      "bytes": 77953,
+      "lite": true
+    }
+  ]
+}
