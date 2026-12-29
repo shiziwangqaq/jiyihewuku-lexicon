@@ -1,8 +1,8 @@
 {
   "v": "v1",
   "bundle": "lexicon.json",
-  "bytes": 3038189,
-  "sha256": "21c6c37ca535928feb9514aaf3f5e2ee33fbc39b4a108280b72d81428359b700",
+  "bytes": 3038233,
+  "sha256": "528f94597601e7e14c7fc2ba154cbeea5dea6ff8cea08843f39afaa9eda7eed5",
   "files": [
     {
       "name": "audio-miss",
@@ -86,7 +86,7 @@
     },
     {
       "name": "dict",
-      "bytes": 1370768,
+      "bytes": 1370774,
       "lite": false
     },
     {
@@ -96,7 +96,7 @@
     },
     {
       "name": "notes",
-      "bytes": 106550,
+      "bytes": 106588,
       "lite": false
     },
     {
