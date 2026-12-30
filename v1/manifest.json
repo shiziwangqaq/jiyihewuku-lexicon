@@ -1,8 +1,8 @@
 {
   "v": "v1",
   "bundle": "lexicon.json",
-  "bytes": 3039632,
-  "sha256": "f6ac35151f1267a323a90d36c81ad2517e6d01fdbeb9a23dda7406b01e95d86a",
+  "bytes": 3053636,
+  "sha256": "524c98e69c73e1c4ddd356114afd7d1451ba55962878689ac837a6f0a6ebb130",
   "files": [
     {
       "name": "audio-miss",
@@ -101,7 +101,7 @@
     },
     {
       "name": "pic-words",
-      "bytes": 83337,
+      "bytes": 97341,
       "lite": false
     },
     {
